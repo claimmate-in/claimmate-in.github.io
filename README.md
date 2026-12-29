@@ -1,1 +1,3 @@
-# claimmate-in.github.io
+# claimmate
+
+Website for claimmate, Your Claim Companion.
